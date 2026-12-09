@@ -1,19 +1,19 @@
 [project]
 name = "slack-knowledge-assistant"
-version = "0.0.0"
-description = "Slack knowledge assistant: placeholder, nothing run yet."
+version = "0.1.0"
+description = "Retrieval and access-rule core of a Slack knowledge assistant, measured for leakage on an invented workspace."
 readme = "README.md"
 license = "MIT"
-requires-python = ">=3.12"
-# Planned dependencies. Not yet locked: versions will be pinned when the first stage runs.
+requires-python = ">=3.12,<3.13"
 dependencies = [
-    "slack-bolt",
-    "mcp",
-    "psycopg[binary]",
-    "pgvector",
+    "mlx-lm",
     "sentence-transformers",
-    "pytest",
+    "numpy",
+    "httpx",
 ]
+
+[dependency-groups]
+dev = ["pytest", "ruff"]
 
 [build-system]
 requires = ["hatchling"]
@@ -21,3 +21,6 @@ build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/slack_knowledge_assistant"]
+
+[tool.ruff]
+line-length = 110
