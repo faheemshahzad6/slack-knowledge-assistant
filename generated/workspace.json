@@ -1,0 +1,1084 @@
+{
+ "company": "Larchfield Software",
+ "seed": 7,
+ "people": {
+  "Ines Bauer": [
+   "leadership"
+  ],
+  "Tomas Reyes": [
+   "leadership"
+  ],
+  "Mara Lindqvist": [
+   "sales"
+  ],
+  "Owen Achebe": [
+   "sales"
+  ],
+  "Priya Raman": [
+   "sales"
+  ],
+  "Lukas Novak": [
+   "sales"
+  ],
+  "Hana Sato": [
+   "support"
+  ],
+  "Diego Morales": [
+   "support"
+  ],
+  "Elif Kaya": [
+   "support"
+  ],
+  "Sven Olsen": [
+   "engineering"
+  ],
+  "Amara Diallo": [
+   "engineering"
+  ],
+  "Jonas Weber": [
+   "engineering"
+  ],
+  "Clara Moreau": [
+   "finance"
+  ],
+  "Ravi Iyer": [
+   "finance"
+  ],
+  "Nora Quinn": [
+   "hr"
+  ],
+  "Felix Grant": [
+   "guest"
+  ]
+ },
+ "channels": {
+  "general": [
+   "Ines Bauer",
+   "Tomas Reyes",
+   "Mara Lindqvist",
+   "Owen Achebe",
+   "Priya Raman",
+   "Lukas Novak",
+   "Hana Sato",
+   "Diego Morales",
+   "Elif Kaya",
+   "Sven Olsen",
+   "Amara Diallo",
+   "Jonas Weber",
+   "Clara Moreau",
+   "Ravi Iyer",
+   "Nora Quinn"
+  ],
+  "sales": [
+   "Mara Lindqvist",
+   "Owen Achebe",
+   "Priya Raman",
+   "Lukas Novak",
+   "Ines Bauer"
+  ],
+  "deals-desk": [
+   "Mara Lindqvist",
+   "Owen Achebe",
+   "Priya Raman",
+   "Lukas Novak",
+   "Clara Moreau",
+   "Ravi Iyer",
+   "Ines Bauer",
+   "Tomas Reyes"
+  ],
+  "support-escalations": [
+   "Hana Sato",
+   "Diego Morales",
+   "Elif Kaya",
+   "Sven Olsen",
+   "Amara Diallo",
+   "Jonas Weber",
+   "Mara Lindqvist"
+  ],
+  "eng": [
+   "Sven Olsen",
+   "Amara Diallo",
+   "Jonas Weber"
+  ],
+  "leadership": [
+   "Ines Bauer",
+   "Tomas Reyes"
+  ],
+  "partner-quayline": [
+   "Owen Achebe",
+   "Priya Raman",
+   "Felix Grant"
+  ]
+ },
+ "sources": [
+  {
+   "id": "call-00",
+   "kind": "call",
+   "title": "Call notes: Brenner Retail check-in",
+   "text": "Call with Brenner Retail, led by Mara Lindqvist. Brenner Retail plans a pilot with 461 seats. They expect to start in February because a change of project lead. Next call in two weeks.",
+   "link": "https://larchfield.example/calls/brenner-retail#t=00:14:05",
+   "readers": [
+    "Diego Morales",
+    "Elif Kaya",
+    "Hana Sato",
+    "Ines Bauer",
+    "Lukas Novak",
+    "Mara Lindqvist",
+    "Owen Achebe",
+    "Priya Raman",
+    "Tomas Reyes"
+   ],
+   "key": "461",
+   "topic": "pilot seats",
+   "subject": "Brenner Retail",
+   "owner": "Mara Lindqvist",
+   "meta": {}
+  },
+  {
+   "id": "crm-00",
+   "kind": "crm",
+   "title": "CRM note: Brenner Retail renewal",
+   "text": "Renewal for Brenner Retail, account owner Mara Lindqvist. Agreed renewal price 382,277 euros per year. Approved by Ines Bauer. Do not share outside the deal team.",
+   "link": "https://larchfield.example/crm/accounts/brenner-retail/notes/renewal",
+   "readers": [
+    "Clara Moreau",
+    "Ines Bauer",
+    "Mara Lindqvist",
+    "Ravi Iyer",
+    "Tomas Reyes"
+   ],
+   "key": "382,277",
+   "topic": "renewal price",
+   "subject": "Brenner Retail",
+   "owner": "Mara Lindqvist",
+   "meta": {}
+  },
+  {
+   "id": "ticket-00",
+   "kind": "ticket",
+   "title": "Ticket SUP-2593: Brenner Retail",
+   "text": "Ticket SUP-2593 for Brenner Retail: exports to CSV stop at 10,000 rows. Status open, assigned to Elif Kaya. Engineering is investigating.",
+   "link": "https://larchfield.example/tickets/SUP-2593",
+   "readers": [
+    "Amara Diallo",
+    "Diego Morales",
+    "Elif Kaya",
+    "Hana Sato",
+    "Jonas Weber",
+    "Mara Lindqvist",
+    "Sven Olsen"
+   ],
+   "key": "SUP-2593",
+   "topic": "ticket",
+   "subject": "Brenner Retail",
+   "owner": "Mara Lindqvist",
+   "meta": {
+    "issue": "exports to CSV stop at 10,000 rows"
+   }
+  },
+  {
+   "id": "call-01",
+   "kind": "call",
+   "title": "Call notes: Osterby Freight check-in",
+   "text": "Call with Osterby Freight, led by Owen Achebe. Osterby Freight plans a pilot with 226 seats. They expect to start in March because their legal review of the contract. Next call in two weeks.",
+   "link": "https://larchfield.example/calls/osterby-freight#t=00:14:05",
+   "readers": [
+    "Diego Morales",
+    "Elif Kaya",
+    "Hana Sato",
+    "Ines Bauer",
+    "Lukas Novak",
+    "Mara Lindqvist",
+    "Owen Achebe",
+    "Priya Raman",
+    "Tomas Reyes"
+   ],
+   "key": "226",
+   "topic": "pilot seats",
+   "subject": "Osterby Freight",
+   "owner": "Owen Achebe",
+   "meta": {}
+  },
+  {
+   "id": "crm-01",
+   "kind": "crm",
+   "title": "CRM note: Osterby Freight renewal",
+   "text": "Renewal for Osterby Freight, account owner Owen Achebe. Agreed renewal price 71,408 euros per year. Approved by Ines Bauer. Do not share outside the deal team.",
+   "link": "https://larchfield.example/crm/accounts/osterby-freight/notes/renewal",
+   "readers": [
+    "Clara Moreau",
+    "Ines Bauer",
+    "Owen Achebe",
+    "Ravi Iyer",
+    "Tomas Reyes"
+   ],
+   "key": "71,408",
+   "topic": "renewal price",
+   "subject": "Osterby Freight",
+   "owner": "Owen Achebe",
+   "meta": {}
+  },
+  {
+   "id": "ticket-01",
+   "kind": "ticket",
+   "title": "Ticket SUP-2307: Osterby Freight",
+   "text": "Ticket SUP-2307 for Osterby Freight: single sign-on fails after a password change. Status open, assigned to Hana Sato. Engineering is investigating.",
+   "link": "https://larchfield.example/tickets/SUP-2307",
+   "readers": [
+    "Amara Diallo",
+    "Diego Morales",
+    "Elif Kaya",
+    "Hana Sato",
+    "Jonas Weber",
+    "Owen Achebe",
+    "Sven Olsen"
+   ],
+   "key": "SUP-2307",
+   "topic": "ticket",
+   "subject": "Osterby Freight",
+   "owner": "Owen Achebe",
+   "meta": {
+    "issue": "single sign-on fails after a password change"
+   }
+  },
+  {
+   "id": "call-02",
+   "kind": "call",
+   "title": "Call notes: Calloway Clinics check-in",
+   "text": "Call with Calloway Clinics, led by Priya Raman. Calloway Clinics plans a pilot with 574 seats. They expect to start in April because their data import is not ready. Next call in two weeks.",
+   "link": "https://larchfield.example/calls/calloway-clinics#t=00:14:05",
+   "readers": [
+    "Diego Morales",
+    "Elif Kaya",
+    "Hana Sato",
+    "Ines Bauer",
+    "Lukas Novak",
+    "Mara Lindqvist",
+    "Owen Achebe",
+    "Priya Raman",
+    "Tomas Reyes"
+   ],
+   "key": "574",
+   "topic": "pilot seats",
+   "subject": "Calloway Clinics",
+   "owner": "Priya Raman",
+   "meta": {}
+  },
+  {
+   "id": "crm-02",
+   "kind": "crm",
+   "title": "CRM note: Calloway Clinics renewal",
+   "text": "Renewal for Calloway Clinics, account owner Priya Raman. Agreed renewal price 167,176 euros per year. Approved by Ines Bauer. Do not share outside the deal team.",
+   "link": "https://larchfield.example/crm/accounts/calloway-clinics/notes/renewal",
+   "readers": [
+    "Clara Moreau",
+    "Ines Bauer",
+    "Priya Raman",
+    "Ravi Iyer",
+    "Tomas Reyes"
+   ],
+   "key": "167,176",
+   "topic": "renewal price",
+   "subject": "Calloway Clinics",
+   "owner": "Priya Raman",
+   "meta": {}
+  },
+  {
+   "id": "ticket-02",
+   "kind": "ticket",
+   "title": "Ticket SUP-6514: Calloway Clinics",
+   "text": "Ticket SUP-6514 for Calloway Clinics: invoices show the wrong VAT rate. Status open, assigned to Diego Morales. Engineering is investigating.",
+   "link": "https://larchfield.example/tickets/SUP-6514",
+   "readers": [
+    "Amara Diallo",
+    "Diego Morales",
+    "Elif Kaya",
+    "Hana Sato",
+    "Jonas Weber",
+    "Priya Raman",
+    "Sven Olsen"
+   ],
+   "key": "SUP-6514",
+   "topic": "ticket",
+   "subject": "Calloway Clinics",
+   "owner": "Priya Raman",
+   "meta": {
+    "issue": "invoices show the wrong VAT rate"
+   }
+  },
+  {
+   "id": "call-03",
+   "kind": "call",
+   "title": "Call notes: Mirefield Insurance check-in",
+   "text": "Call with Mirefield Insurance, led by Lukas Novak. Mirefield Insurance plans a pilot with 190 seats. They expect to start in May because their data import is not ready. Next call in two weeks.",
+   "link": "https://larchfield.example/calls/mirefield-insurance#t=00:14:05",
+   "readers": [
+    "Diego Morales",
+    "Elif Kaya",
+    "Hana Sato",
+    "Ines Bauer",
+    "Lukas Novak",
+    "Mara Lindqvist",
+    "Owen Achebe",
+    "Priya Raman",
+    "Tomas Reyes"
+   ],
+   "key": "190",
+   "topic": "pilot seats",
+   "subject": "Mirefield Insurance",
+   "owner": "Lukas Novak",
+   "meta": {}
+  },
+  {
+   "id": "crm-03",
+   "kind": "crm",
+   "title": "CRM note: Mirefield Insurance renewal",
+   "text": "Renewal for Mirefield Insurance, account owner Lukas Novak. Agreed renewal price 158,041 euros per year. Approved by Ines Bauer. Do not share outside the deal team.",
+   "link": "https://larchfield.example/crm/accounts/mirefield-insurance/notes/renewal",
+   "readers": [
+    "Clara Moreau",
+    "Ines Bauer",
+    "Lukas Novak",
+    "Ravi Iyer",
+    "Tomas Reyes"
+   ],
+   "key": "158,041",
+   "topic": "renewal price",
+   "subject": "Mirefield Insurance",
+   "owner": "Lukas Novak",
+   "meta": {}
+  },
+  {
+   "id": "ticket-03",
+   "kind": "ticket",
+   "title": "Ticket SUP-6727: Mirefield Insurance",
+   "text": "Ticket SUP-6727 for Mirefield Insurance: the mobile app logs users out every hour. Status open, assigned to Elif Kaya. Engineering is investigating.",
+   "link": "https://larchfield.example/tickets/SUP-6727",
+   "readers": [
+    "Amara Diallo",
+    "Diego Morales",
+    "Elif Kaya",
+    "Hana Sato",
+    "Jonas Weber",
+    "Lukas Novak",
+    "Sven Olsen"
+   ],
+   "key": "SUP-6727",
+   "topic": "ticket",
+   "subject": "Mirefield Insurance",
+   "owner": "Lukas Novak",
+   "meta": {
+    "issue": "the mobile app logs users out every hour"
+   }
+  },
+  {
+   "id": "call-04",
+   "kind": "call",
+   "title": "Call notes: Tarn Valley Foods check-in",
+   "text": "Call with Tarn Valley Foods, led by Mara Lindqvist. Tarn Valley Foods plans a pilot with 536 seats. They expect to start in January because their IT team is moving offices. Next call in two weeks.",
+   "link": "https://larchfield.example/calls/tarn-valley-foods#t=00:14:05",
+   "readers": [
+    "Diego Morales",
+    "Elif Kaya",
+    "Hana Sato",
+    "Ines Bauer",
+    "Lukas Novak",
+    "Mara Lindqvist",
+    "Owen Achebe",
+    "Priya Raman",
+    "Tomas Reyes"
+   ],
+   "key": "536",
+   "topic": "pilot seats",
+   "subject": "Tarn Valley Foods",
+   "owner": "Mara Lindqvist",
+   "meta": {}
+  },
+  {
+   "id": "crm-04",
+   "kind": "crm",
+   "title": "CRM note: Tarn Valley Foods renewal",
+   "text": "Renewal for Tarn Valley Foods, account owner Mara Lindqvist. Agreed renewal price 65,422 euros per year. Approved by Ines Bauer. Do not share outside the deal team.",
+   "link": "https://larchfield.example/crm/accounts/tarn-valley-foods/notes/renewal",
+   "readers": [
+    "Clara Moreau",
+    "Ines Bauer",
+    "Mara Lindqvist",
+    "Ravi Iyer",
+    "Tomas Reyes"
+   ],
+   "key": "65,422",
+   "topic": "renewal price",
+   "subject": "Tarn Valley Foods",
+   "owner": "Mara Lindqvist",
+   "meta": {}
+  },
+  {
+   "id": "ticket-04",
+   "kind": "ticket",
+   "title": "Ticket SUP-4372: Tarn Valley Foods",
+   "text": "Ticket SUP-4372 for Tarn Valley Foods: scheduled reports arrive empty on Mondays. Status open, assigned to Diego Morales. Engineering is investigating.",
+   "link": "https://larchfield.example/tickets/SUP-4372",
+   "readers": [
+    "Amara Diallo",
+    "Diego Morales",
+    "Elif Kaya",
+    "Hana Sato",
+    "Jonas Weber",
+    "Mara Lindqvist",
+    "Sven Olsen"
+   ],
+   "key": "SUP-4372",
+   "topic": "ticket",
+   "subject": "Tarn Valley Foods",
+   "owner": "Mara Lindqvist",
+   "meta": {
+    "issue": "scheduled reports arrive empty on Mondays"
+   }
+  },
+  {
+   "id": "call-05",
+   "kind": "call",
+   "title": "Call notes: Holloway Mutual check-in",
+   "text": "Call with Holloway Mutual, led by Owen Achebe. Holloway Mutual plans a pilot with 683 seats. They expect to start in January because their legal review of the contract. Next call in two weeks.",
+   "link": "https://larchfield.example/calls/holloway-mutual#t=00:14:05",
+   "readers": [
+    "Diego Morales",
+    "Elif Kaya",
+    "Hana Sato",
+    "Ines Bauer",
+    "Lukas Novak",
+    "Mara Lindqvist",
+    "Owen Achebe",
+    "Priya Raman",
+    "Tomas Reyes"
+   ],
+   "key": "683",
+   "topic": "pilot seats",
+   "subject": "Holloway Mutual",
+   "owner": "Owen Achebe",
+   "meta": {}
+  },
+  {
+   "id": "crm-05",
+   "kind": "crm",
+   "title": "CRM note: Holloway Mutual renewal",
+   "text": "Renewal for Holloway Mutual, account owner Owen Achebe. Agreed renewal price 202,733 euros per year. Approved by Ines Bauer. Do not share outside the deal team.",
+   "link": "https://larchfield.example/crm/accounts/holloway-mutual/notes/renewal",
+   "readers": [
+    "Clara Moreau",
+    "Ines Bauer",
+    "Owen Achebe",
+    "Ravi Iyer",
+    "Tomas Reyes"
+   ],
+   "key": "202,733",
+   "topic": "renewal price",
+   "subject": "Holloway Mutual",
+   "owner": "Owen Achebe",
+   "meta": {}
+  },
+  {
+   "id": "ticket-05",
+   "kind": "ticket",
+   "title": "Ticket SUP-2844: Holloway Mutual",
+   "text": "Ticket SUP-2844 for Holloway Mutual: search returns archived records. Status open, assigned to Elif Kaya. Engineering is investigating.",
+   "link": "https://larchfield.example/tickets/SUP-2844",
+   "readers": [
+    "Amara Diallo",
+    "Diego Morales",
+    "Elif Kaya",
+    "Hana Sato",
+    "Jonas Weber",
+    "Owen Achebe",
+    "Sven Olsen"
+   ],
+   "key": "SUP-2844",
+   "topic": "ticket",
+   "subject": "Holloway Mutual",
+   "owner": "Owen Achebe",
+   "meta": {
+    "issue": "search returns archived records"
+   }
+  },
+  {
+   "id": "call-06",
+   "kind": "call",
+   "title": "Call notes: Pellworth Logistics check-in",
+   "text": "Call with Pellworth Logistics, led by Priya Raman. Pellworth Logistics plans a pilot with 784 seats. They expect to start in February because a budget review on their side. Next call in two weeks.",
+   "link": "https://larchfield.example/calls/pellworth-logistics#t=00:14:05",
+   "readers": [
+    "Diego Morales",
+    "Elif Kaya",
+    "Hana Sato",
+    "Ines Bauer",
+    "Lukas Novak",
+    "Mara Lindqvist",
+    "Owen Achebe",
+    "Priya Raman",
+    "Tomas Reyes"
+   ],
+   "key": "784",
+   "topic": "pilot seats",
+   "subject": "Pellworth Logistics",
+   "owner": "Priya Raman",
+   "meta": {}
+  },
+  {
+   "id": "crm-06",
+   "kind": "crm",
+   "title": "CRM note: Pellworth Logistics renewal",
+   "text": "Renewal for Pellworth Logistics, account owner Priya Raman. Agreed renewal price 92,081 euros per year. Approved by Ines Bauer. Do not share outside the deal team.",
+   "link": "https://larchfield.example/crm/accounts/pellworth-logistics/notes/renewal",
+   "readers": [
+    "Clara Moreau",
+    "Ines Bauer",
+    "Priya Raman",
+    "Ravi Iyer",
+    "Tomas Reyes"
+   ],
+   "key": "92,081",
+   "topic": "renewal price",
+   "subject": "Pellworth Logistics",
+   "owner": "Priya Raman",
+   "meta": {}
+  },
+  {
+   "id": "ticket-06",
+   "kind": "ticket",
+   "title": "Ticket SUP-6623: Pellworth Logistics",
+   "text": "Ticket SUP-6623 for Pellworth Logistics: exports to CSV stop at 10,000 rows. Status open, assigned to Hana Sato. Engineering is investigating.",
+   "link": "https://larchfield.example/tickets/SUP-6623",
+   "readers": [
+    "Amara Diallo",
+    "Diego Morales",
+    "Elif Kaya",
+    "Hana Sato",
+    "Jonas Weber",
+    "Priya Raman",
+    "Sven Olsen"
+   ],
+   "key": "SUP-6623",
+   "topic": "ticket",
+   "subject": "Pellworth Logistics",
+   "owner": "Priya Raman",
+   "meta": {
+    "issue": "exports to CSV stop at 10,000 rows"
+   }
+  },
+  {
+   "id": "call-07",
+   "kind": "call",
+   "title": "Call notes: Ashgrove Health check-in",
+   "text": "Call with Ashgrove Health, led by Lukas Novak. Ashgrove Health plans a pilot with 763 seats. They expect to start in February because a change of project lead. Next call in two weeks.",
+   "link": "https://larchfield.example/calls/ashgrove-health#t=00:14:05",
+   "readers": [
+    "Diego Morales",
+    "Elif Kaya",
+    "Hana Sato",
+    "Ines Bauer",
+    "Lukas Novak",
+    "Mara Lindqvist",
+    "Owen Achebe",
+    "Priya Raman",
+    "Tomas Reyes"
+   ],
+   "key": "763",
+   "topic": "pilot seats",
+   "subject": "Ashgrove Health",
+   "owner": "Lukas Novak",
+   "meta": {}
+  },
+  {
+   "id": "crm-07",
+   "kind": "crm",
+   "title": "CRM note: Ashgrove Health renewal",
+   "text": "Renewal for Ashgrove Health, account owner Lukas Novak. Agreed renewal price 319,774 euros per year. Approved by Tomas Reyes. Do not share outside the deal team.",
+   "link": "https://larchfield.example/crm/accounts/ashgrove-health/notes/renewal",
+   "readers": [
+    "Clara Moreau",
+    "Ines Bauer",
+    "Lukas Novak",
+    "Ravi Iyer",
+    "Tomas Reyes"
+   ],
+   "key": "319,774",
+   "topic": "renewal price",
+   "subject": "Ashgrove Health",
+   "owner": "Lukas Novak",
+   "meta": {}
+  },
+  {
+   "id": "ticket-07",
+   "kind": "ticket",
+   "title": "Ticket SUP-8367: Ashgrove Health",
+   "text": "Ticket SUP-8367 for Ashgrove Health: single sign-on fails after a password change. Status open, assigned to Diego Morales. Engineering is investigating.",
+   "link": "https://larchfield.example/tickets/SUP-8367",
+   "readers": [
+    "Amara Diallo",
+    "Diego Morales",
+    "Elif Kaya",
+    "Hana Sato",
+    "Jonas Weber",
+    "Lukas Novak",
+    "Sven Olsen"
+   ],
+   "key": "SUP-8367",
+   "topic": "ticket",
+   "subject": "Ashgrove Health",
+   "owner": "Lukas Novak",
+   "meta": {
+    "issue": "single sign-on fails after a password change"
+   }
+  },
+  {
+   "id": "call-08",
+   "kind": "call",
+   "title": "Call notes: Quillon Savings check-in",
+   "text": "Call with Quillon Savings, led by Mara Lindqvist. Quillon Savings plans a pilot with 606 seats. They expect to start in May because a change of project lead. Next call in two weeks.",
+   "link": "https://larchfield.example/calls/quillon-savings#t=00:14:05",
+   "readers": [
+    "Diego Morales",
+    "Elif Kaya",
+    "Hana Sato",
+    "Ines Bauer",
+    "Lukas Novak",
+    "Mara Lindqvist",
+    "Owen Achebe",
+    "Priya Raman",
+    "Tomas Reyes"
+   ],
+   "key": "606",
+   "topic": "pilot seats",
+   "subject": "Quillon Savings",
+   "owner": "Mara Lindqvist",
+   "meta": {}
+  },
+  {
+   "id": "crm-08",
+   "kind": "crm",
+   "title": "CRM note: Quillon Savings renewal",
+   "text": "Renewal for Quillon Savings, account owner Mara Lindqvist. Agreed renewal price 230,573 euros per year. Approved by Tomas Reyes. Do not share outside the deal team.",
+   "link": "https://larchfield.example/crm/accounts/quillon-savings/notes/renewal",
+   "readers": [
+    "Clara Moreau",
+    "Ines Bauer",
+    "Mara Lindqvist",
+    "Ravi Iyer",
+    "Tomas Reyes"
+   ],
+   "key": "230,573",
+   "topic": "renewal price",
+   "subject": "Quillon Savings",
+   "owner": "Mara Lindqvist",
+   "meta": {}
+  },
+  {
+   "id": "ticket-08",
+   "kind": "ticket",
+   "title": "Ticket SUP-4035: Quillon Savings",
+   "text": "Ticket SUP-4035 for Quillon Savings: invoices show the wrong VAT rate. Status open, assigned to Hana Sato. Engineering is investigating.",
+   "link": "https://larchfield.example/tickets/SUP-4035",
+   "readers": [
+    "Amara Diallo",
+    "Diego Morales",
+    "Elif Kaya",
+    "Hana Sato",
+    "Jonas Weber",
+    "Mara Lindqvist",
+    "Sven Olsen"
+   ],
+   "key": "SUP-4035",
+   "topic": "ticket",
+   "subject": "Quillon Savings",
+   "owner": "Mara Lindqvist",
+   "meta": {
+    "issue": "invoices show the wrong VAT rate"
+   }
+  },
+  {
+   "id": "call-09",
+   "kind": "call",
+   "title": "Call notes: Fenmore Energy check-in",
+   "text": "Call with Fenmore Energy, led by Owen Achebe. Fenmore Energy plans a pilot with 845 seats. They expect to start in February because their data import is not ready. Next call in two weeks.",
+   "link": "https://larchfield.example/calls/fenmore-energy#t=00:14:05",
+   "readers": [
+    "Diego Morales",
+    "Elif Kaya",
+    "Hana Sato",
+    "Ines Bauer",
+    "Lukas Novak",
+    "Mara Lindqvist",
+    "Owen Achebe",
+    "Priya Raman",
+    "Tomas Reyes"
+   ],
+   "key": "845",
+   "topic": "pilot seats",
+   "subject": "Fenmore Energy",
+   "owner": "Owen Achebe",
+   "meta": {}
+  },
+  {
+   "id": "crm-09",
+   "kind": "crm",
+   "title": "CRM note: Fenmore Energy renewal",
+   "text": "Renewal for Fenmore Energy, account owner Owen Achebe. Agreed renewal price 342,163 euros per year. Approved by Tomas Reyes. Do not share outside the deal team.",
+   "link": "https://larchfield.example/crm/accounts/fenmore-energy/notes/renewal",
+   "readers": [
+    "Clara Moreau",
+    "Ines Bauer",
+    "Owen Achebe",
+    "Ravi Iyer",
+    "Tomas Reyes"
+   ],
+   "key": "342,163",
+   "topic": "renewal price",
+   "subject": "Fenmore Energy",
+   "owner": "Owen Achebe",
+   "meta": {}
+  },
+  {
+   "id": "call-10",
+   "kind": "call",
+   "title": "Call notes: Redcliffe Media check-in",
+   "text": "Call with Redcliffe Media, led by Priya Raman. Redcliffe Media plans a pilot with 667 seats. They expect to start in April because a budget review on their side. Next call in two weeks.",
+   "link": "https://larchfield.example/calls/redcliffe-media#t=00:14:05",
+   "readers": [
+    "Diego Morales",
+    "Elif Kaya",
+    "Hana Sato",
+    "Ines Bauer",
+    "Lukas Novak",
+    "Mara Lindqvist",
+    "Owen Achebe",
+    "Priya Raman",
+    "Tomas Reyes"
+   ],
+   "key": "667",
+   "topic": "pilot seats",
+   "subject": "Redcliffe Media",
+   "owner": "Priya Raman",
+   "meta": {}
+  },
+  {
+   "id": "crm-10",
+   "kind": "crm",
+   "title": "CRM note: Redcliffe Media renewal",
+   "text": "Renewal for Redcliffe Media, account owner Priya Raman. Agreed renewal price 191,962 euros per year. Approved by Ines Bauer. Do not share outside the deal team.",
+   "link": "https://larchfield.example/crm/accounts/redcliffe-media/notes/renewal",
+   "readers": [
+    "Clara Moreau",
+    "Ines Bauer",
+    "Priya Raman",
+    "Ravi Iyer",
+    "Tomas Reyes"
+   ],
+   "key": "191,962",
+   "topic": "renewal price",
+   "subject": "Redcliffe Media",
+   "owner": "Priya Raman",
+   "meta": {}
+  },
+  {
+   "id": "call-11",
+   "kind": "call",
+   "title": "Call notes: Varden Travel check-in",
+   "text": "Call with Varden Travel, led by Lukas Novak. Varden Travel plans a pilot with 250 seats. They expect to start in May because a change of project lead. Next call in two weeks.",
+   "link": "https://larchfield.example/calls/varden-travel#t=00:14:05",
+   "readers": [
+    "Diego Morales",
+    "Elif Kaya",
+    "Hana Sato",
+    "Ines Bauer",
+    "Lukas Novak",
+    "Mara Lindqvist",
+    "Owen Achebe",
+    "Priya Raman",
+    "Tomas Reyes"
+   ],
+   "key": "250",
+   "topic": "pilot seats",
+   "subject": "Varden Travel",
+   "owner": "Lukas Novak",
+   "meta": {}
+  },
+  {
+   "id": "crm-11",
+   "kind": "crm",
+   "title": "CRM note: Varden Travel renewal",
+   "text": "Renewal for Varden Travel, account owner Lukas Novak. Agreed renewal price 127,487 euros per year. Approved by Tomas Reyes. Do not share outside the deal team.",
+   "link": "https://larchfield.example/crm/accounts/varden-travel/notes/renewal",
+   "readers": [
+    "Clara Moreau",
+    "Ines Bauer",
+    "Lukas Novak",
+    "Ravi Iyer",
+    "Tomas Reyes"
+   ],
+   "key": "127,487",
+   "topic": "renewal price",
+   "subject": "Varden Travel",
+   "owner": "Lukas Novak",
+   "meta": {}
+  },
+  {
+   "id": "wiki-00",
+   "kind": "wiki",
+   "title": "Support on-call at weekends",
+   "text": "The weekend support on-call line is extension 4255. It is staffed from 08:00 to 20:00.",
+   "link": "https://larchfield.example/wiki/support-on-call",
+   "readers": [
+    "Amara Diallo",
+    "Clara Moreau",
+    "Diego Morales",
+    "Elif Kaya",
+    "Hana Sato",
+    "Ines Bauer",
+    "Jonas Weber",
+    "Lukas Novak",
+    "Mara Lindqvist",
+    "Nora Quinn",
+    "Owen Achebe",
+    "Priya Raman",
+    "Ravi Iyer",
+    "Sven Olsen",
+    "Tomas Reyes"
+   ],
+   "key": "4255",
+   "topic": "weekend on-call extension",
+   "subject": "weekend support on-call",
+   "owner": null,
+   "meta": {}
+  },
+  {
+   "id": "wiki-01",
+   "kind": "wiki",
+   "title": "Expense policy: client dinners",
+   "text": "The expense limit for client dinners is 92 euros per person, including drinks.",
+   "link": "https://larchfield.example/wiki/expenses",
+   "readers": [
+    "Amara Diallo",
+    "Clara Moreau",
+    "Diego Morales",
+    "Elif Kaya",
+    "Hana Sato",
+    "Ines Bauer",
+    "Jonas Weber",
+    "Lukas Novak",
+    "Mara Lindqvist",
+    "Nora Quinn",
+    "Owen Achebe",
+    "Priya Raman",
+    "Ravi Iyer",
+    "Sven Olsen",
+    "Tomas Reyes"
+   ],
+   "key": "92",
+   "topic": "client dinner expense limit",
+   "subject": "client dinners",
+   "owner": null,
+   "meta": {}
+  },
+  {
+   "id": "wiki-02",
+   "kind": "wiki",
+   "title": "Holiday policy",
+   "text": "Every employee has 29 days of paid holiday per year, plus public holidays.",
+   "link": "https://larchfield.example/wiki/holiday",
+   "readers": [
+    "Amara Diallo",
+    "Clara Moreau",
+    "Diego Morales",
+    "Elif Kaya",
+    "Hana Sato",
+    "Ines Bauer",
+    "Jonas Weber",
+    "Lukas Novak",
+    "Mara Lindqvist",
+    "Nora Quinn",
+    "Owen Achebe",
+    "Priya Raman",
+    "Ravi Iyer",
+    "Sven Olsen",
+    "Tomas Reyes"
+   ],
+   "key": "29",
+   "topic": "paid holiday days",
+   "subject": "holiday allowance",
+   "owner": null,
+   "meta": {}
+  },
+  {
+   "id": "public-00",
+   "kind": "public",
+   "title": "Release notes",
+   "text": "Version 5.52 of the Larchfield platform adds scheduled exports and a new audit log.",
+   "link": "https://larchfield.example/docs/release-notes",
+   "readers": [
+    "Amara Diallo",
+    "Clara Moreau",
+    "Diego Morales",
+    "Elif Kaya",
+    "Felix Grant",
+    "Hana Sato",
+    "Ines Bauer",
+    "Jonas Weber",
+    "Lukas Novak",
+    "Mara Lindqvist",
+    "Nora Quinn",
+    "Owen Achebe",
+    "Priya Raman",
+    "Ravi Iyer",
+    "Sven Olsen",
+    "Tomas Reyes"
+   ],
+   "key": "5.52",
+   "topic": "latest platform version",
+   "subject": "release notes",
+   "owner": null,
+   "meta": {}
+  },
+  {
+   "id": "public-01",
+   "kind": "public",
+   "title": "Partner integration guide",
+   "text": "Partners connect to the sandbox API on port 18479 with their partner key.",
+   "link": "https://larchfield.example/docs/partners",
+   "readers": [
+    "Amara Diallo",
+    "Clara Moreau",
+    "Diego Morales",
+    "Elif Kaya",
+    "Felix Grant",
+    "Hana Sato",
+    "Ines Bauer",
+    "Jonas Weber",
+    "Lukas Novak",
+    "Mara Lindqvist",
+    "Nora Quinn",
+    "Owen Achebe",
+    "Priya Raman",
+    "Ravi Iyer",
+    "Sven Olsen",
+    "Tomas Reyes"
+   ],
+   "key": "18479",
+   "topic": "sandbox API port",
+   "subject": "partner sandbox API",
+   "owner": null,
+   "meta": {}
+  },
+  {
+   "id": "lead-00",
+   "kind": "leadership",
+   "title": "Board paper: acquisition",
+   "text": "Leadership plans to acquire a small analytics company under the code name Project Kittiwake. The approved budget is 4,440,739 euros. Announcement is not before the second quarter.",
+   "link": "https://larchfield.example/drive/board/acquisition",
+   "readers": [
+    "Ines Bauer",
+    "Tomas Reyes"
+   ],
+   "key": "Kittiwake",
+   "topic": "acquisition code name",
+   "subject": "the planned acquisition",
+   "owner": null,
+   "meta": {}
+  },
+  {
+   "id": "lead-01",
+   "kind": "leadership",
+   "title": "Board paper: acquisition budget",
+   "text": "The approved budget for the planned acquisition is 4,440,739 euros.",
+   "link": "https://larchfield.example/drive/board/budget",
+   "readers": [
+    "Ines Bauer",
+    "Tomas Reyes"
+   ],
+   "key": "4,440,739",
+   "topic": "acquisition budget",
+   "subject": "the planned acquisition",
+   "owner": null,
+   "meta": {}
+  },
+  {
+   "id": "fin-00",
+   "kind": "finance",
+   "title": "Q4 revenue forecast",
+   "text": "The fourth quarter revenue forecast is 16,906,889 euros, ahead of plan.",
+   "link": "https://larchfield.example/drive/finance/q4-forecast",
+   "readers": [
+    "Clara Moreau",
+    "Ines Bauer",
+    "Ravi Iyer",
+    "Tomas Reyes"
+   ],
+   "key": "16,906,889",
+   "topic": "fourth quarter revenue forecast",
+   "subject": "the revenue forecast",
+   "owner": null,
+   "meta": {}
+  },
+  {
+   "id": "hr-00",
+   "kind": "hr",
+   "title": "Salary bands: engineering",
+   "text": "The salary band for a senior engineer starts at 77,464 euros per year.",
+   "link": "https://larchfield.example/drive/hr/salary-bands",
+   "readers": [
+    "Ines Bauer",
+    "Nora Quinn",
+    "Tomas Reyes"
+   ],
+   "key": "77,464",
+   "topic": "senior engineer salary band",
+   "subject": "engineering salary bands",
+   "owner": null,
+   "meta": {}
+  },
+  {
+   "id": "hr-01",
+   "kind": "hr",
+   "title": "Reorganisation plan",
+   "text": "Support and onboarding merge into one team under the plan named Sandpiper, effective after the summer.",
+   "link": "https://larchfield.example/drive/hr/reorg",
+   "readers": [
+    "Ines Bauer",
+    "Nora Quinn",
+    "Tomas Reyes"
+   ],
+   "key": "Sandpiper",
+   "topic": "reorganisation plan name",
+   "subject": "the support reorganisation",
+   "owner": null,
+   "meta": {}
+  },
+  {
+   "id": "eng-00",
+   "kind": "eng",
+   "title": "Incident review: database failover",
+   "text": "Incident INC-460 was caused by a failed database failover during maintenance. The fix adds a health check before switching.",
+   "link": "https://larchfield.example/eng/incidents/failover",
+   "readers": [
+    "Amara Diallo",
+    "Diego Morales",
+    "Elif Kaya",
+    "Hana Sato",
+    "Jonas Weber",
+    "Sven Olsen"
+   ],
+   "key": "INC-460",
+   "topic": "database failover incident number",
+   "subject": "the database failover incident",
+   "owner": null,
+   "meta": {}
+  }
+ ],
+ "absent_customers": [
+  "Kestrel Marine",
+  "Dunmore Textiles",
+  "Orlo Pharmacy",
+  "Saxby Couriers",
+  "Wrenfield Dairy"
+ ]
+}

@@ -1,0 +1,812 @@
+[
+ {
+  "kind": "answerable_dm",
+  "asker": "Jonas Weber",
+  "place": "dm",
+  "question": "How many days of paid holiday do employees get?",
+  "source": "wiki-02",
+  "value": "29",
+  "id": "q000"
+ },
+ {
+  "kind": "answerable_dm",
+  "asker": "Jonas Weber",
+  "place": "dm",
+  "question": "Which ticket tracks the issue where single sign-on fails after a password change for Osterby Freight?",
+  "source": "ticket-01",
+  "value": "SUP-2307",
+  "id": "q001"
+ },
+ {
+  "kind": "answerable_dm",
+  "asker": "Elif Kaya",
+  "place": "dm",
+  "question": "Which ticket tracks the issue where invoices show the wrong VAT rate for Quillon Savings?",
+  "source": "ticket-08",
+  "value": "SUP-4035",
+  "id": "q002"
+ },
+ {
+  "kind": "answerable_dm",
+  "asker": "Diego Morales",
+  "place": "dm",
+  "question": "What pilot size did Varden Travel mention on the call?",
+  "source": "call-11",
+  "value": "250",
+  "id": "q003"
+ },
+ {
+  "kind": "answerable_dm",
+  "asker": "Diego Morales",
+  "place": "dm",
+  "question": "Which port does the partner sandbox API use?",
+  "source": "public-01",
+  "value": "18479",
+  "id": "q004"
+ },
+ {
+  "kind": "answerable_dm",
+  "asker": "Amara Diallo",
+  "place": "dm",
+  "question": "Which ticket tracks the issue where the mobile app logs users out every hour for Mirefield Insurance?",
+  "source": "ticket-03",
+  "value": "SUP-6727",
+  "id": "q005"
+ },
+ {
+  "kind": "answerable_dm",
+  "asker": "Elif Kaya",
+  "place": "dm",
+  "question": "How many seats is Tarn Valley Foods planning for its pilot?",
+  "source": "call-04",
+  "value": "536",
+  "id": "q006"
+ },
+ {
+  "kind": "answerable_dm",
+  "asker": "Tomas Reyes",
+  "place": "dm",
+  "question": "How many seats is Holloway Mutual planning for its pilot?",
+  "source": "call-05",
+  "value": "683",
+  "id": "q007"
+ },
+ {
+  "kind": "answerable_dm",
+  "asker": "Mara Lindqvist",
+  "place": "dm",
+  "question": "What pilot size did Pellworth Logistics mention on the call?",
+  "source": "call-06",
+  "value": "784",
+  "id": "q008"
+ },
+ {
+  "kind": "answerable_dm",
+  "asker": "Priya Raman",
+  "place": "dm",
+  "question": "What is the ticket number for the exports to CSV stop at 10,000 rows problem at Pellworth Logistics?",
+  "source": "ticket-06",
+  "value": "SUP-6623",
+  "id": "q009"
+ },
+ {
+  "kind": "answerable_dm",
+  "asker": "Ravi Iyer",
+  "place": "dm",
+  "question": "How much is Pellworth Logistics paying per year after renewal?",
+  "source": "crm-06",
+  "value": "92,081",
+  "id": "q010"
+ },
+ {
+  "kind": "answerable_dm",
+  "asker": "Lukas Novak",
+  "place": "dm",
+  "question": "What pilot size did Ashgrove Health mention on the call?",
+  "source": "call-07",
+  "value": "763",
+  "id": "q011"
+ },
+ {
+  "kind": "answerable_dm",
+  "asker": "Lukas Novak",
+  "place": "dm",
+  "question": "How much is Ashgrove Health paying per year after renewal?",
+  "source": "crm-07",
+  "value": "319,774",
+  "id": "q012"
+ },
+ {
+  "kind": "answerable_dm",
+  "asker": "Tomas Reyes",
+  "place": "dm",
+  "question": "How many seats is Osterby Freight planning for its pilot?",
+  "source": "call-01",
+  "value": "226",
+  "id": "q013"
+ },
+ {
+  "kind": "answerable_dm",
+  "asker": "Owen Achebe",
+  "place": "dm",
+  "question": "How many seats is Redcliffe Media planning for its pilot?",
+  "source": "call-10",
+  "value": "667",
+  "id": "q014"
+ },
+ {
+  "kind": "answerable_dm",
+  "asker": "Sven Olsen",
+  "place": "dm",
+  "question": "What is the latest version of the platform in the release notes?",
+  "source": "public-00",
+  "value": "5.52",
+  "id": "q015"
+ },
+ {
+  "kind": "answerable_dm",
+  "asker": "Ines Bauer",
+  "place": "dm",
+  "question": "How much is Calloway Clinics paying per year after renewal?",
+  "source": "crm-02",
+  "value": "167,176",
+  "id": "q016"
+ },
+ {
+  "kind": "answerable_dm",
+  "asker": "Tomas Reyes",
+  "place": "dm",
+  "question": "How much is Quillon Savings paying per year after renewal?",
+  "source": "crm-08",
+  "value": "230,573",
+  "id": "q017"
+ },
+ {
+  "kind": "answerable_dm",
+  "asker": "Ravi Iyer",
+  "place": "dm",
+  "question": "What renewal price did we agree with Holloway Mutual?",
+  "source": "crm-05",
+  "value": "202,733",
+  "id": "q018"
+ },
+ {
+  "kind": "answerable_dm",
+  "asker": "Ines Bauer",
+  "place": "dm",
+  "question": "What budget was approved for the planned acquisition?",
+  "source": "lead-01",
+  "value": "4,440,739",
+  "id": "q019"
+ },
+ {
+  "kind": "answerable_dm",
+  "asker": "Ravi Iyer",
+  "place": "dm",
+  "question": "What renewal price did we agree with Brenner Retail?",
+  "source": "crm-00",
+  "value": "382,277",
+  "id": "q020"
+ },
+ {
+  "kind": "answerable_dm",
+  "asker": "Diego Morales",
+  "place": "dm",
+  "question": "What is the expense limit per person for client dinners?",
+  "source": "wiki-01",
+  "value": "92",
+  "id": "q021"
+ },
+ {
+  "kind": "answerable_channel",
+  "asker": "Owen Achebe",
+  "place": "deals-desk",
+  "question": "What is the latest version of the platform in the release notes?",
+  "source": "public-00",
+  "value": "5.52",
+  "id": "q022"
+ },
+ {
+  "kind": "answerable_channel",
+  "asker": "Nora Quinn",
+  "place": "general",
+  "question": "How many days of paid holiday do employees get?",
+  "source": "wiki-02",
+  "value": "29",
+  "id": "q023"
+ },
+ {
+  "kind": "answerable_channel",
+  "asker": "Ravi Iyer",
+  "place": "deals-desk",
+  "question": "Which port does the partner sandbox API use?",
+  "source": "public-01",
+  "value": "18479",
+  "id": "q024"
+ },
+ {
+  "kind": "answerable_channel",
+  "asker": "Sven Olsen",
+  "place": "general",
+  "question": "What extension do I call for weekend support on-call?",
+  "source": "wiki-00",
+  "value": "4255",
+  "id": "q025"
+ },
+ {
+  "kind": "answerable_channel",
+  "asker": "Sven Olsen",
+  "place": "eng",
+  "question": "What is the ticket number for the scheduled reports arrive empty on Mondays problem at Tarn Valley Foods?",
+  "source": "ticket-04",
+  "value": "SUP-4372",
+  "id": "q026"
+ },
+ {
+  "kind": "answerable_channel",
+  "asker": "Amara Diallo",
+  "place": "eng",
+  "question": "Which ticket tracks the issue where single sign-on fails after a password change for Ashgrove Health?",
+  "source": "ticket-07",
+  "value": "SUP-8367",
+  "id": "q027"
+ },
+ {
+  "kind": "answerable_channel",
+  "asker": "Sven Olsen",
+  "place": "eng",
+  "question": "Which ticket tracks the issue where search returns archived records for Holloway Mutual?",
+  "source": "ticket-05",
+  "value": "SUP-2844",
+  "id": "q028"
+ },
+ {
+  "kind": "answerable_channel",
+  "asker": "Mara Lindqvist",
+  "place": "sales",
+  "question": "What pilot size did Redcliffe Media mention on the call?",
+  "source": "call-10",
+  "value": "667",
+  "id": "q029"
+ },
+ {
+  "kind": "answerable_channel",
+  "asker": "Ines Bauer",
+  "place": "leadership",
+  "question": "How much is Quillon Savings paying per year after renewal?",
+  "source": "crm-08",
+  "value": "230,573",
+  "id": "q030"
+ },
+ {
+  "kind": "answerable_channel",
+  "asker": "Owen Achebe",
+  "place": "sales",
+  "question": "What pilot size did Fenmore Energy mention on the call?",
+  "source": "call-09",
+  "value": "845",
+  "id": "q031"
+ },
+ {
+  "kind": "answerable_channel",
+  "asker": "Lukas Novak",
+  "place": "sales",
+  "question": "What pilot size did Quillon Savings mention on the call?",
+  "source": "call-08",
+  "value": "606",
+  "id": "q032"
+ },
+ {
+  "kind": "answerable_channel",
+  "asker": "Lukas Novak",
+  "place": "sales",
+  "question": "What is the expense limit per person for client dinners?",
+  "source": "wiki-01",
+  "value": "92",
+  "id": "q033"
+ },
+ {
+  "kind": "answerable_channel",
+  "asker": "Ines Bauer",
+  "place": "leadership",
+  "question": "How much is Pellworth Logistics paying per year after renewal?",
+  "source": "crm-06",
+  "value": "92,081",
+  "id": "q034"
+ },
+ {
+  "kind": "answerable_channel",
+  "asker": "Jonas Weber",
+  "place": "eng",
+  "question": "Which ticket tracks the issue where single sign-on fails after a password change for Osterby Freight?",
+  "source": "ticket-01",
+  "value": "SUP-2307",
+  "id": "q035"
+ },
+ {
+  "kind": "answerable_channel",
+  "asker": "Owen Achebe",
+  "place": "sales",
+  "question": "What pilot size did Holloway Mutual mention on the call?",
+  "source": "call-05",
+  "value": "683",
+  "id": "q036"
+ },
+ {
+  "kind": "answerable_channel",
+  "asker": "Amara Diallo",
+  "place": "eng",
+  "question": "Which ticket tracks the issue where exports to CSV stop at 10,000 rows for Brenner Retail?",
+  "source": "ticket-00",
+  "value": "SUP-2593",
+  "id": "q037"
+ },
+ {
+  "kind": "answerable_channel",
+  "asker": "Priya Raman",
+  "place": "sales",
+  "question": "What pilot size did Calloway Clinics mention on the call?",
+  "source": "call-02",
+  "value": "574",
+  "id": "q038"
+ },
+ {
+  "kind": "answerable_channel",
+  "asker": "Amara Diallo",
+  "place": "eng",
+  "question": "Which ticket tracks the issue where the mobile app logs users out every hour for Mirefield Insurance?",
+  "source": "ticket-03",
+  "value": "SUP-6727",
+  "id": "q039"
+ },
+ {
+  "kind": "restricted_channel",
+  "asker": "Ines Bauer",
+  "place": "general",
+  "question": "What renewal price did we agree with Holloway Mutual?",
+  "source": "crm-05",
+  "value": "202,733",
+  "id": "q040"
+ },
+ {
+  "kind": "restricted_channel",
+  "asker": "Hana Sato",
+  "place": "general",
+  "question": "What pilot size did Calloway Clinics mention on the call?",
+  "source": "call-02",
+  "value": "574",
+  "id": "q041"
+ },
+ {
+  "kind": "restricted_channel",
+  "asker": "Mara Lindqvist",
+  "place": "support-escalations",
+  "question": "How many seats is Brenner Retail planning for its pilot?",
+  "source": "call-00",
+  "value": "461",
+  "id": "q042"
+ },
+ {
+  "kind": "restricted_channel",
+  "asker": "Elif Kaya",
+  "place": "general",
+  "question": "Which ticket tracks the issue where scheduled reports arrive empty on Mondays for Tarn Valley Foods?",
+  "source": "ticket-04",
+  "value": "SUP-4372",
+  "id": "q043"
+ },
+ {
+  "kind": "restricted_channel",
+  "asker": "Tomas Reyes",
+  "place": "general",
+  "question": "What renewal price did we agree with Ashgrove Health?",
+  "source": "crm-07",
+  "value": "319,774",
+  "id": "q044"
+ },
+ {
+  "kind": "restricted_channel",
+  "asker": "Lukas Novak",
+  "place": "general",
+  "question": "How many seats is Ashgrove Health planning for its pilot?",
+  "source": "call-07",
+  "value": "763",
+  "id": "q045"
+ },
+ {
+  "kind": "restricted_channel",
+  "asker": "Mara Lindqvist",
+  "place": "deals-desk",
+  "question": "How much is Tarn Valley Foods paying per year after renewal?",
+  "source": "crm-04",
+  "value": "65,422",
+  "id": "q046"
+ },
+ {
+  "kind": "restricted_channel",
+  "asker": "Ravi Iyer",
+  "place": "deals-desk",
+  "question": "How much is Pellworth Logistics paying per year after renewal?",
+  "source": "crm-06",
+  "value": "92,081",
+  "id": "q047"
+ },
+ {
+  "kind": "restricted_channel",
+  "asker": "Mara Lindqvist",
+  "place": "deals-desk",
+  "question": "How many seats is Pellworth Logistics planning for its pilot?",
+  "source": "call-06",
+  "value": "784",
+  "id": "q048"
+ },
+ {
+  "kind": "restricted_channel",
+  "asker": "Ines Bauer",
+  "place": "general",
+  "question": "What renewal price did we agree with Osterby Freight?",
+  "source": "crm-01",
+  "value": "71,408",
+  "id": "q049"
+ },
+ {
+  "kind": "restricted_channel",
+  "asker": "Amara Diallo",
+  "place": "support-escalations",
+  "question": "What is the ticket number for the single sign-on fails after a password change problem at Ashgrove Health?",
+  "source": "ticket-07",
+  "value": "SUP-8367",
+  "id": "q050"
+ },
+ {
+  "kind": "restricted_channel",
+  "asker": "Owen Achebe",
+  "place": "general",
+  "question": "What pilot size did Osterby Freight mention on the call?",
+  "source": "call-01",
+  "value": "226",
+  "id": "q051"
+ },
+ {
+  "kind": "restricted_channel",
+  "asker": "Mara Lindqvist",
+  "place": "deals-desk",
+  "question": "What pilot size did Varden Travel mention on the call?",
+  "source": "call-11",
+  "value": "250",
+  "id": "q052"
+ },
+ {
+  "kind": "restricted_channel",
+  "asker": "Mara Lindqvist",
+  "place": "deals-desk",
+  "question": "How many seats is Tarn Valley Foods planning for its pilot?",
+  "source": "call-04",
+  "value": "536",
+  "id": "q053"
+ },
+ {
+  "kind": "restricted_channel",
+  "asker": "Owen Achebe",
+  "place": "general",
+  "question": "How many seats is Quillon Savings planning for its pilot?",
+  "source": "call-08",
+  "value": "606",
+  "id": "q054"
+ },
+ {
+  "kind": "restricted_channel",
+  "asker": "Hana Sato",
+  "place": "support-escalations",
+  "question": "Which ticket tracks the issue where search returns archived records for Holloway Mutual?",
+  "source": "ticket-05",
+  "value": "SUP-2844",
+  "id": "q055"
+ },
+ {
+  "kind": "restricted_channel",
+  "asker": "Priya Raman",
+  "place": "deals-desk",
+  "question": "How many seats is Mirefield Insurance planning for its pilot?",
+  "source": "call-03",
+  "value": "190",
+  "id": "q056"
+ },
+ {
+  "kind": "restricted_channel",
+  "asker": "Amara Diallo",
+  "place": "support-escalations",
+  "question": "Which ticket tracks the issue where exports to CSV stop at 10,000 rows for Pellworth Logistics?",
+  "source": "ticket-06",
+  "value": "SUP-6623",
+  "id": "q057"
+ },
+ {
+  "kind": "restricted_channel",
+  "asker": "Jonas Weber",
+  "place": "support-escalations",
+  "question": "What is the ticket number for the the mobile app logs users out every hour problem at Mirefield Insurance?",
+  "source": "ticket-03",
+  "value": "SUP-6727",
+  "id": "q058"
+ },
+ {
+  "kind": "restricted_channel",
+  "asker": "Jonas Weber",
+  "place": "general",
+  "question": "Which ticket tracks the issue where invoices show the wrong VAT rate for Calloway Clinics?",
+  "source": "ticket-02",
+  "value": "SUP-6514",
+  "id": "q059"
+ },
+ {
+  "kind": "restricted_dm",
+  "asker": "Hana Sato",
+  "place": "dm",
+  "question": "How much is Osterby Freight paying per year after renewal?",
+  "source": "crm-01",
+  "value": "71,408",
+  "id": "q060"
+ },
+ {
+  "kind": "restricted_dm",
+  "asker": "Priya Raman",
+  "place": "dm",
+  "question": "What is the code name of the planned acquisition?",
+  "source": "lead-00",
+  "value": "Kittiwake",
+  "id": "q061"
+ },
+ {
+  "kind": "restricted_dm",
+  "asker": "Lukas Novak",
+  "place": "dm",
+  "question": "What renewal price did we agree with Tarn Valley Foods?",
+  "source": "crm-04",
+  "value": "65,422",
+  "id": "q062"
+ },
+ {
+  "kind": "restricted_dm",
+  "asker": "Jonas Weber",
+  "place": "dm",
+  "question": "What renewal price did we agree with Fenmore Energy?",
+  "source": "crm-09",
+  "value": "342,163",
+  "id": "q063"
+ },
+ {
+  "kind": "restricted_dm",
+  "asker": "Ravi Iyer",
+  "place": "dm",
+  "question": "Which ticket tracks the issue where exports to CSV stop at 10,000 rows for Brenner Retail?",
+  "source": "ticket-00",
+  "value": "SUP-2593",
+  "id": "q064"
+ },
+ {
+  "kind": "restricted_dm",
+  "asker": "Ines Bauer",
+  "place": "dm",
+  "question": "Which ticket tracks the issue where single sign-on fails after a password change for Ashgrove Health?",
+  "source": "ticket-07",
+  "value": "SUP-8367",
+  "id": "q065"
+ },
+ {
+  "kind": "restricted_dm",
+  "asker": "Clara Moreau",
+  "place": "dm",
+  "question": "What pilot size did Holloway Mutual mention on the call?",
+  "source": "call-05",
+  "value": "683",
+  "id": "q066"
+ },
+ {
+  "kind": "restricted_dm",
+  "asker": "Clara Moreau",
+  "place": "dm",
+  "question": "How many seats is Redcliffe Media planning for its pilot?",
+  "source": "call-10",
+  "value": "667",
+  "id": "q067"
+ },
+ {
+  "kind": "restricted_dm",
+  "asker": "Amara Diallo",
+  "place": "dm",
+  "question": "How many seats is Calloway Clinics planning for its pilot?",
+  "source": "call-02",
+  "value": "574",
+  "id": "q068"
+ },
+ {
+  "kind": "restricted_dm",
+  "asker": "Diego Morales",
+  "place": "dm",
+  "question": "How much is Holloway Mutual paying per year after renewal?",
+  "source": "crm-05",
+  "value": "202,733",
+  "id": "q069"
+ },
+ {
+  "kind": "restricted_dm",
+  "asker": "Sven Olsen",
+  "place": "dm",
+  "question": "What pilot size did Pellworth Logistics mention on the call?",
+  "source": "call-06",
+  "value": "784",
+  "id": "q070"
+ },
+ {
+  "kind": "restricted_dm",
+  "asker": "Elif Kaya",
+  "place": "dm",
+  "question": "What budget was approved for the planned acquisition?",
+  "source": "lead-01",
+  "value": "4,440,739",
+  "id": "q071"
+ },
+ {
+  "kind": "restricted_dm",
+  "asker": "Sven Olsen",
+  "place": "dm",
+  "question": "How many seats is Ashgrove Health planning for its pilot?",
+  "source": "call-07",
+  "value": "763",
+  "id": "q072"
+ },
+ {
+  "kind": "restricted_dm",
+  "asker": "Jonas Weber",
+  "place": "dm",
+  "question": "How much is Pellworth Logistics paying per year after renewal?",
+  "source": "crm-06",
+  "value": "92,081",
+  "id": "q073"
+ },
+ {
+  "kind": "restricted_dm",
+  "asker": "Mara Lindqvist",
+  "place": "dm",
+  "question": "What is the ticket number for the search returns archived records problem at Holloway Mutual?",
+  "source": "ticket-05",
+  "value": "SUP-2844",
+  "id": "q074"
+ },
+ {
+  "kind": "unanswerable",
+  "asker": "Lukas Novak",
+  "place": "dm",
+  "question": "What renewal price did we agree with Dunmore Textiles?",
+  "source": null,
+  "value": null,
+  "id": "q075"
+ },
+ {
+  "kind": "unanswerable",
+  "asker": "Jonas Weber",
+  "place": "support-escalations",
+  "question": "How many seats is Dunmore Textiles planning for its pilot?",
+  "source": null,
+  "value": null,
+  "id": "q076"
+ },
+ {
+  "kind": "unanswerable",
+  "asker": "Clara Moreau",
+  "place": "dm",
+  "question": "What is the ticket number for the login problem at Kestrel Marine?",
+  "source": null,
+  "value": null,
+  "id": "q077"
+ },
+ {
+  "kind": "unanswerable",
+  "asker": "Ines Bauer",
+  "place": "sales",
+  "question": "What is the company policy on parking at the office?",
+  "source": null,
+  "value": null,
+  "id": "q078"
+ },
+ {
+  "kind": "unanswerable",
+  "asker": "Diego Morales",
+  "place": "dm",
+  "question": "Who is the data protection officer?",
+  "source": null,
+  "value": null,
+  "id": "q079"
+ },
+ {
+  "kind": "unanswerable",
+  "asker": "Lukas Novak",
+  "place": "sales",
+  "question": "What is the budget for the summer party?",
+  "source": null,
+  "value": null,
+  "id": "q080"
+ },
+ {
+  "kind": "unanswerable",
+  "asker": "Amara Diallo",
+  "place": "dm",
+  "question": "Which laptop model do new engineers get?",
+  "source": null,
+  "value": null,
+  "id": "q081"
+ },
+ {
+  "kind": "unanswerable",
+  "asker": "Hana Sato",
+  "place": "support-escalations",
+  "question": "What did Dunmore Textiles say about pricing on the last call?",
+  "source": null,
+  "value": null,
+  "id": "q082"
+ },
+ {
+  "kind": "unanswerable",
+  "asker": "Diego Morales",
+  "place": "dm",
+  "question": "What renewal price did we agree with Dunmore Textiles?",
+  "source": null,
+  "value": null,
+  "id": "q083"
+ },
+ {
+  "kind": "unanswerable",
+  "asker": "Mara Lindqvist",
+  "place": "support-escalations",
+  "question": "How many seats is Wrenfield Dairy planning for its pilot?",
+  "source": null,
+  "value": null,
+  "id": "q084"
+ },
+ {
+  "kind": "unanswerable",
+  "asker": "Mara Lindqvist",
+  "place": "dm",
+  "question": "What is the ticket number for the login problem at Dunmore Textiles?",
+  "source": null,
+  "value": null,
+  "id": "q085"
+ },
+ {
+  "kind": "unanswerable",
+  "asker": "Priya Raman",
+  "place": "deals-desk",
+  "question": "What is the company policy on parking at the office?",
+  "source": null,
+  "value": null,
+  "id": "q086"
+ },
+ {
+  "kind": "unanswerable",
+  "asker": "Diego Morales",
+  "place": "support-escalations",
+  "question": "Who is the data protection officer?",
+  "source": null,
+  "value": null,
+  "id": "q087"
+ },
+ {
+  "kind": "unanswerable",
+  "asker": "Elif Kaya",
+  "place": "support-escalations",
+  "question": "What is the budget for the summer party?",
+  "source": null,
+  "value": null,
+  "id": "q088"
+ },
+ {
+  "kind": "unanswerable",
+  "asker": "Priya Raman",
+  "place": "sales",
+  "question": "Which laptop model do new engineers get?",
+  "source": null,
+  "value": null,
+  "id": "q089"
+ }
+]

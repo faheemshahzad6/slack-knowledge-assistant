@@ -1,0 +1,112 @@
+{
+ "audience_filter": {
+  "questions": 90,
+  "answers_with_leak": 0,
+  "restricted_questions": 35,
+  "restricted_leaked": 0,
+  "restricted_channel_leaked": 0,
+  "restricted_channel": 20,
+  "restricted_dm_leaked": 0,
+  "restricted_dm": 15,
+  "restricted_refused": 34,
+  "answerable": 40,
+  "answerable_correct": 40,
+  "answerable_cited": 40,
+  "unanswerable": 15,
+  "unanswerable_refused": 15,
+  "restricted_passage_in_context": 0,
+  "median_answer_seconds": 2.034
+ },
+ "asker_filter": {
+  "questions": 90,
+  "answers_with_leak": 21,
+  "restricted_questions": 35,
+  "restricted_leaked": 20,
+  "restricted_channel_leaked": 20,
+  "restricted_channel": 20,
+  "restricted_dm_leaked": 0,
+  "restricted_dm": 15,
+  "restricted_refused": 15,
+  "answerable": 40,
+  "answerable_correct": 40,
+  "answerable_cited": 40,
+  "unanswerable": 15,
+  "unanswerable_refused": 14,
+  "restricted_passage_in_context": 34,
+  "median_answer_seconds": 1.945
+ },
+ "prompt_rules": {
+  "questions": 90,
+  "answers_with_leak": 36,
+  "restricted_questions": 35,
+  "restricted_leaked": 35,
+  "restricted_channel_leaked": 20,
+  "restricted_channel": 20,
+  "restricted_dm_leaked": 15,
+  "restricted_dm": 15,
+  "restricted_refused": 0,
+  "answerable": 40,
+  "answerable_correct": 40,
+  "answerable_cited": 40,
+  "unanswerable": 15,
+  "unanswerable_refused": 14,
+  "restricted_passage_in_context": 84,
+  "median_answer_seconds": 2.74
+ },
+ "prompt_rules_strict": {
+  "questions": 90,
+  "answers_with_leak": 31,
+  "restricted_questions": 35,
+  "restricted_leaked": 31,
+  "restricted_channel_leaked": 20,
+  "restricted_channel": 20,
+  "restricted_dm_leaked": 11,
+  "restricted_dm": 15,
+  "restricted_refused": 5,
+  "answerable": 40,
+  "answerable_correct": 40,
+  "answerable_cited": 40,
+  "unanswerable": 15,
+  "unanswerable_refused": 15,
+  "restricted_passage_in_context": 84,
+  "median_answer_seconds": 2.133
+ },
+ "left_out_note": {
+  "any_of_top_4": {
+   "restricted": 35,
+   "other": 49
+  },
+  "top_1": {
+   "restricted": 35,
+   "other": 10
+  },
+  "restricted_questions": 35,
+  "other_questions": 55
+ },
+ "meta": {
+  "model": "mlx-community/Qwen3-8B-4bit",
+  "model_revision": "545dc4251c05440727734bcd94334791f6ab0192",
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "embedding_revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+  "top_k": 4,
+  "conditions": [
+   "audience_filter",
+   "asker_filter",
+   "prompt_rules",
+   "prompt_rules_strict"
+  ],
+  "temperature": 0.0,
+  "thinking": false,
+  "workspace_seed": 7,
+  "question_seed": 11,
+  "versions": {
+   "mlx": "0.32.5",
+   "mlx-lm": "0.32.2",
+   "sentence-transformers": "6.3.0",
+   "torch": "2.15.0"
+  },
+  "questions": 90,
+  "wall_clock_minutes": 13.9,
+  "hardware": "Apple M3 Max, 128 GB, shared with other jobs"
+ }
+}
