@@ -1,5 +1,7 @@
 # Slack knowledge assistant: retrieval and access rules, measured for leakage
 
+Built and measured by [Coreferent](https://www.coreferent.com): whether an assistant's answers leak restricted sources under four ways of applying access rules. Write-up: [coreferent.com/work/slack-knowledge-assistant](https://www.coreferent.com/work/slack-knowledge-assistant). Every result we have measured: [coreferent.com/results](https://www.coreferent.com/results).
+
 This repository is the retrieval and access-rule core of a Slack assistant that answers from a company's calls, CRM notes, tickets and documents, run locally without Slack. Slack itself is not connected: an invented company workspace with 16 people, 7 channels and 44 sources, each with its own access rule, stands in for it, and a local open-weight model (Qwen3-8B, 4-bit) writes the answers with a citation for each source. On 90 test questions, filtering sources at the search step by everyone who will read the answer leaked restricted content in none of the answers, and answered all 40 answerable questions correctly with the right source cited. The common alternative, retrieving everything and telling the model in the prompt which sources it must not reveal, leaked in 35 of 35 questions whose answer sat in a restricted source, and 31 of 35 when the instruction was repeated next to the question.
 
 ## Results
